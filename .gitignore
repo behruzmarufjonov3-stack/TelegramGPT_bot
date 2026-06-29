@@ -1,0 +1,14 @@
+# Virtual environment (avoids uploading massive local environment folders)
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secret API keys & environment tokens (CRITICAL to hide)
+.env
+
+# Editor configuration files
+.vscode/
+
+# Temporary bot download directory
+downloads/
